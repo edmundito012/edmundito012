@@ -1,141 +1,70 @@
 # Hi, I'm Edmundo Albarracín 👋
 
-**Telecommunications Engineer focused on Systems Engineering, Observability, Cloud Infrastructure and Cybersecurity.**
+**Telecommunications Engineer | Systems & Network Observability | FPGA / DSP**
 
-Currently working on **railway telecommunications and critical infrastructure systems**, while pursuing a **Double Master's Degree in Telecommunication Engineering and Cybersecurity** at the University of Alcalá.
+I'm pursuing a Double Master's Degree in Telecommunication Engineering and Cybersecurity at the University of Alcalá (Madrid, Spain). I enjoy building and validating systems where networks, software, digital hardware and operational reliability meet.
 
-I enjoy building systems that connect **networks, software, infrastructure and observability**, with a particular interest in understanding how systems behave, fail and recover.
+Previously, I completed a Telecommunications Engineering internship at Scalian Spain (May–November 2026), working on railway telecommunications, systems verification and validation, and technical documentation.
 
----
+[LinkedIn](https://www.linkedin.com/in/edmundo-albarracin/) · [NetPulse](https://github.com/edmundito012/netpulse-network-observability-platform) · [FPGA OFDM](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver)
 
-## 🚀 What I'm working on
+## Featured engineering projects
 
-- Building **NetPulse**, a network observability and incident management platform
-- Deepening my knowledge of **Linux, networking and distributed systems**
-- Developing infrastructure automation with **Python and CI/CD**
-- Expanding into **Cloud, Kubernetes, Infrastructure as Code and OpenTelemetry**
-- Exploring the intersection of **telecommunications, cybersecurity and critical infrastructure**
+### [NetPulse — Network Observability & Incident Management](https://github.com/edmundito012/netpulse-network-observability-platform)
 
----
+A network observability platform that turns infrastructure signals into operational context.
 
-## ⭐ Featured Project
+- ICMP/SNMP monitoring, latency, packet loss and availability.
+- Alert detection, deduplication, incident management and explainable correlation.
+- JWT/RBAC, PostgreSQL persistence, WebSocket updates and Prometheus metrics.
+- Automated tests, Docker-based development, CI with GitHub Actions, CodeQL and dependency monitoring.
 
-### NetPulse — Network Observability & Incident Management Platform
+**Stack:** Python · FastAPI · PostgreSQL · Docker · Prometheus · SNMP · ICMP
 
-A network observability platform designed to turn infrastructure signals into useful operational context.
+### [FPGA 16-QAM OFDM Transceiver](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver)
 
-**Current stack**
+An academic digital baseband communications chain, from image data to reconstructed bytes, implemented in VHDL using Vivado FFT/IFFT and CORDIC IPs.
 
-`Python` · `FastAPI` · `PostgreSQL` · `Docker` · `Prometheus` · `SNMP` · `ICMP` · `WebSockets` · `GitHub Actions`
+- Integrated XSim regression: 43 OFDM frames, 172 pilots, 1,024/1,024 bytes recovered.
+- 0 observed bit errors out of 8,192 in the simulated +0.35 rad phase channel.
+- 8/8 vendor-independent GHDL testbenches passed in CI.
+- Three fresh CSV traces reproduced the archived data byte for byte; BER and timing/resource results documented.
 
-NetPulse currently includes:
+**Stack:** VHDL · Vivado · MATLAB · GHDL · Tcl · GitHub Actions
 
-- ICMP and SNMP network monitoring
-- Network availability, latency and packet-loss analysis
-- Alert detection and deduplication
-- Incident management
-- Explainable alert correlation
-- JWT authentication and RBAC
-- Prometheus application metrics
-- Real-time updates with WebSockets
-- PostgreSQL persistence and migrations
-- Automated testing
-- CI with GitHub Actions
-- CodeQL and dependency monitoring
+[Engineering case study](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/blob/main/docs/engineering-validation.md) · [Pre-release v0.1.0](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/releases/tag/v0.1.0)
 
-### Current engineering roadmap
+*Results are from simulation; physical FPGA/RF validation is not yet demonstrated.*
 
-`OpenTelemetry` → `Grafana / Loki / Tempo` → `Kubernetes` → `Helm` → `Terraform` → `AWS`
+### [University App](https://github.com/edmundito012/university-app)
 
-👉 **[Explore NetPulse](https://github.com/edmundito012/netpulse-network-observability-platform)**
+University management web application for students, teachers, subjects and grades. Angular frontend, Spring Boot backend and JWT authentication.
 
----
+## Technical toolkit
 
-## 🧰 Technical Stack
+| Area | Technologies and concepts |
+|---|---|
+| Systems & networking | Linux, TCP/IP, IPv4/IPv6, OSPF, SNMP, ICMP, Wireshark, VoIP/SIP |
+| Software & automation | Python, FastAPI, Java, Spring Boot, Bash, REST APIs, WebSockets |
+| Digital communications | VHDL, Vivado, MATLAB, OFDM, QAM, FFT/IFFT, CORDIC, GHDL |
+| Data | PostgreSQL, SQLAlchemy, Alembic |
+| Observability & DevOps | Prometheus, structured logging, Docker, Git, GitHub Actions, CodeQL, Dependabot |
+| Security | JWT, RBAC; further study in cybersecurity |
 
-### Systems & Networking
+**Currently learning:** Kubernetes, Terraform, AWS, OpenTelemetry and Grafana. These are learning and roadmap areas, not claims of production experience.
 
-`Linux` · `TCP/IP` · `IPv4/IPv6` · `OSPF` · `SNMP` · `ICMP` · `Wireshark` · `VoIP / SIP`
+## Engineering interests
 
-### Software & Automation
+Network observability · Platform engineering · SRE · Cloud infrastructure · Network automation · Digital communications / FPGA · Cybersecurity · Critical infrastructure
 
-`Python` · `FastAPI` · `Java` · `Spring Boot` · `Bash` · `REST APIs` · `WebSockets`
+## Education
 
-### Data
+- Double Master's Degree in Telecommunication Engineering & Cybersecurity — University of Alcalá (in progress, 2026–2028)
+- Bachelor's Degree in Telecommunications Engineering — University of Alcalá (2026)
+- Erasmus+ — Łódź University of Technology (2024–2025)
 
-`PostgreSQL` · `SQLAlchemy` · `Alembic`
-
-### Observability
-
-`Prometheus` · `Structured Logging` · `Health Checks` · `Metrics`
-
-### DevOps & Security
-
-`Docker` · `Git` · `GitHub Actions` · `CI/CD` · `CodeQL` · `Dependabot` · `JWT` · `RBAC`
-
-### Currently learning
-
-`Kubernetes` · `Terraform` · `AWS` · `OpenTelemetry` · `Grafana`
+**Languages:** Spanish (native) · English (B2 certified) · German (A2)
 
 ---
 
-## 🧠 Engineering interests
-
-I'm especially interested in:
-
-- Platform Engineering
-- Site Reliability Engineering
-- Observability Engineering
-- Cloud Infrastructure
-- Systems Engineering
-- Network Automation
-- Cybersecurity
-- Critical Infrastructure
-
-Long term, I want to work on systems where **software, networks, cloud infrastructure and operational reliability meet**.
-
----
-
-## 🔬 Areas I also want to explore
-
-My telecommunications background also gives me an interest in:
-
-- Embedded systems
-- GNSS / GPS telemetry
-- IoT and edge systems
-- Performance benchmarking
-- Network telemetry
-- Mobile applications for infrastructure monitoring
-
-I am particularly interested in connecting these areas with cloud platforms and observability.
-
----
-
-## 📚 Education
-
-**Double Master's Degree in Telecommunication Engineering & Cybersecurity**  
-University of Alcalá · 2026–2028
-
-**Bachelor's Degree in Telecommunications Engineering**  
-University of Alcalá · 2020–2026
-
-**Erasmus+ — Telecommunications Engineering**  
-Lodz University of Technology · 2024–2025
-
----
-
-## 🌍 Languages
-
-- Spanish — Native
-- English — B2 certified
-- German — A2
-
----
-
-## 📫 Connect with me
-
-**LinkedIn:**  
-https://www.linkedin.com/in/edmundo-albarracin/
-
-**GitHub:**  
-https://github.com/edmundito012
+Madrid, Spain · [Connect with me on LinkedIn](https://www.linkedin.com/in/edmundo-albarracin/)
