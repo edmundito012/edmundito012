@@ -40,31 +40,19 @@ An academic digital baseband communications chain, from image data to reconstruc
 
 University management web application for students, teachers, subjects and grades. Angular frontend, Spring Boot backend and JWT authentication.
 
+### SDN Network Automation Lab (academic)
+
+Tree and spine-leaf topology experiments using Python, Ryu, OpenFlow 1.3, Mininet and Docker. Offline policy validation and both automated emulation jobs passed.
+
+### Wavelet & Fourier Signal Processing (Bachelor's thesis)
+
+Reproducible Python experiments with ECG denoising, time-frequency analysis and transform-domain image compression. Unit tests, synthetic-data CI and external-data reproduction passed. Research experiments, not clinical validation.
+
+*Academic repositories remain private while publication permissions are reviewed.*
+
 ## Technical toolkit
 
 | Area | Technologies and concepts |
 |---|---|
 | Systems & networking | Linux, TCP/IP, IPv4/IPv6, OSPF, SNMP, ICMP, Wireshark, VoIP/SIP |
 | Software & automation | Python, FastAPI, Java, Spring Boot, Bash, REST APIs, WebSockets |
-| Digital communications | VHDL, Vivado, MATLAB, OFDM, QAM, FFT/IFFT, CORDIC, GHDL |
-| Data | PostgreSQL, SQLAlchemy, Alembic |
-| Observability & DevOps | Prometheus, structured logging, Docker, Git, GitHub Actions, CodeQL, Dependabot |
-| Security | JWT, RBAC; further study in cybersecurity |
-
-**Currently learning:** Kubernetes, Terraform, AWS, OpenTelemetry and Grafana. These are learning and roadmap areas, not claims of production experience.
-
-## Engineering interests
-
-Network observability · Platform engineering · SRE · Cloud infrastructure · Network automation · Digital communications / FPGA · Cybersecurity · Critical infrastructure
-
-## Education
-
-- Double Master's Degree in Telecommunication Engineering & Cybersecurity — University of Alcalá (in progress, 2026–2028)
-- Bachelor's Degree in Telecommunications Engineering — University of Alcalá (2026)
-- Erasmus+ — Łódź University of Technology (2024–2025)
-
-**Languages:** Spanish (native) · English (B2 certified) · German (A2)
-
----
-
-Madrid, Spain · [Connect with me on LinkedIn](https://www.linkedin.com/in/edmundo-albarracin/)
