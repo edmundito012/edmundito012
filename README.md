@@ -1,58 +1,42 @@
 # Hi, I'm Edmundo Albarracín 👋
 
-**Telecommunications Engineer | Systems & Network Observability | FPGA / DSP**
+**Telecommunications Engineer | Systems & Network Engineering | Observability | FPGA / DSP**
 
-I'm pursuing a Double Master's Degree in Telecommunication Engineering and Cybersecurity at the University of Alcalá (Madrid, Spain). I enjoy building and validating systems where networks, software, digital hardware and operational reliability meet.
+Based in Madrid, Spain. Pursuing a double master's degree in Telecommunications Engineering and Cybersecurity at the University of Alcalá. I build and validate systems at the intersection of networks, software, infrastructure and digital communications.
 
-Previously, I completed a Telecommunications Engineering internship at Scalian Spain (May–November 2026), working on railway telecommunications, systems verification and validation, and technical documentation.
+Previously completed a six-month engineering internship at Scalian Spain (May–November 2026), supporting railway telecommunications verification and validation, functional testing and technical documentation.
 
-[LinkedIn](https://www.linkedin.com/in/edmundo-albarracin/) · [NetPulse](https://github.com/edmundito012/netpulse-network-observability-platform) · [FPGA OFDM](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver)
+[LinkedIn](https://www.linkedin.com/in/edmundo-albarracin/) · [NetPulse](https://github.com/edmundito012/netpulse-network-observability-platform)
 
-## Featured engineering projects
+## Selected engineering projects
 
-### [NetPulse — Network Observability & Incident Management](https://github.com/edmundito012/netpulse-network-observability-platform)
+| Project | Engineering scope | Validation |
+|---|---|---|
+| [NetPulse](https://github.com/edmundito012/netpulse-network-observability-platform) | ICMP/SNMP monitoring, alerts, incident correlation, JWT/RBAC, PostgreSQL, WebSockets, Prometheus | 350+ automated tests passed; Docker, GitHub Actions, CodeQL |
+| [SDN Network Automation Lab](https://github.com/edmundito012/sdn-network-automation-lab) | Python, Ryu, OpenFlow 1.3, Mininet, Docker; routing and firewall policies | 8 unit tests; both tree/spine-leaf firewall integration jobs passed |
+| [FPGA 16-QAM OFDM Transceiver](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver) | VHDL, Vivado FFT/IFFT and CORDIC, MATLAB | 1,024/1,024 bytes recovered, 0 observed bit errors in the simulated +0.35 rad scenario; 8/8 GHDL testbenches passed |
+| [Wavelet & Fourier Research](https://github.com/edmundito012/wavelet-signal-processing-research) | Bachelor's thesis; Python, SciPy, ECG denoising, time-frequency analysis, image compression | 8 tests; synthetic and external-data CI passed; peak detection F1 ≈ 0.993 in research experiment |
+| [University App](https://github.com/edmundito012/university-app) | Java, Spring Boot, Angular, JWT; university management | Full-stack academic application |
 
-A network observability platform that turns infrastructure signals into operational context.
-
-- ICMP/SNMP monitoring, latency, packet loss and availability.
-- Alert detection, deduplication, incident management and explainable correlation.
-- JWT/RBAC, PostgreSQL persistence, WebSocket updates and Prometheus metrics.
-- Automated tests, Docker-based development, CI with GitHub Actions, CodeQL and dependency monitoring.
-
-**Stack:** Python · FastAPI · PostgreSQL · Docker · Prometheus · SNMP · ICMP
-
-### [FPGA 16-QAM OFDM Transceiver](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver)
-
-An academic digital baseband communications chain, from image data to reconstructed bytes, implemented in VHDL using Vivado FFT/IFFT and CORDIC IPs.
-
-- Integrated XSim regression: 43 OFDM frames, 172 pilots, 1,024/1,024 bytes recovered.
-- 0 observed bit errors out of 8,192 in the simulated +0.35 rad phase channel.
-- 8/8 vendor-independent GHDL testbenches passed in CI.
-- Three fresh CSV traces reproduced the archived data byte for byte; BER and timing/resource results documented.
-
-**Stack:** VHDL · Vivado · MATLAB · GHDL · Tcl · GitHub Actions
-
-[Engineering case study](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/blob/main/docs/engineering-validation.md) · [Pre-release v0.1.0](https://github.com/edmundito012/fpga-16qam-ofdm-transceiver/releases/tag/v0.1.0)
-
-*Results are from simulation; physical FPGA/RF validation is not yet demonstrated.*
-
-### [University App](https://github.com/edmundito012/university-app)
-
-University management web application for students, teachers, subjects and grades. Angular frontend, Spring Boot backend and JWT authentication.
-
-### SDN Network Automation Lab (academic)
-
-Tree and spine-leaf topology experiments using Python, Ryu, OpenFlow 1.3, Mininet and Docker. Offline policy validation and both automated emulation jobs passed.
-
-### Wavelet & Fourier Signal Processing (Bachelor's thesis)
-
-Reproducible Python experiments with ECG denoising, time-frequency analysis and transform-domain image compression. Unit tests, synthetic-data CI and external-data reproduction passed. Research experiments, not clinical validation.
-
-*Academic repositories remain private while publication permissions are reviewed.*
+FPGA results are simulation-only, and ECG results are non-clinical research. SDN and Wavelet public versions exclude original third-party and sensitive academic materials. See each project's documentation for limitations and reproduction steps.
 
 ## Technical toolkit
 
 | Area | Technologies and concepts |
 |---|---|
-| Systems & networking | Linux, TCP/IP, IPv4/IPv6, OSPF, SNMP, ICMP, Wireshark, VoIP/SIP |
+| Systems & networking | Linux, TCP/IP, IPv4/IPv6, OSPF, SNMP, ICMP, Wireshark, VoIP/SIP, OpenFlow |
 | Software & automation | Python, FastAPI, Java, Spring Boot, Bash, REST APIs, WebSockets |
+| Data | PostgreSQL, SQLAlchemy, Alembic |
+| Observability & DevOps | Prometheus, Docker, Git, GitHub Actions, CI, metrics, structured logging |
+| Security | JWT, RBAC, TLS, CodeQL, dependency monitoring |
+| Digital communications | VHDL, Vivado, MATLAB, FFT/IFFT, OFDM, digital signal processing |
+
+**Currently learning:** Kubernetes, Terraform, AWS, OpenTelemetry, Grafana and defensive cybersecurity.
+
+## Education
+
+- Double Master's in Telecommunications Engineering & Cybersecurity — University of Alcalá (2026–2028, in progress)
+- Bachelor's in Telecommunications Engineering — University of Alcalá (2026)
+- Erasmus+ — Łódź University of Technology (2024–2025)
+
+**Engineering interests:** Network Automation · Observability · Systems Engineering · Cloud Infrastructure · Cybersecurity · Digital Communications.
